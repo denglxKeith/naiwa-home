@@ -1,0 +1,11 @@
+{
+  "name": "naiwa-home",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://denglxkeith.github.io/naiwa-home/",
+  "scripts": {
+    "test": "node --test world.test.js"
+  }
+}

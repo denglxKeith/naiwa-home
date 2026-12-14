@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#f4b751">
+<title>奶蛙的家 · 小屋探索</title>
+<meta name="description" content="和奶蛙一起逛逛阳光洒进的小屋，收集十二枚藏在日常里的小星星。">
+<link rel="icon" href="assets/bust.webp">
+<link rel="preload" as="image" href="./assets/home.webp">
+<link rel="preload" as="fetch" crossorigin href="./assets/naiwa-refined.glb">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="challenge.css">
+</head>
+<body>
+<main id="game" aria-label="奶蛙的家，探索游戏" tabindex="0">
+  <div id="stage">
+    <img id="back" src="./assets/home.webp" alt="阳光客厅" draggable="false">
+    <div id="glow"></div>
+    <div id="env"></div>
+    <div id="destination"></div>
+    <div id="shadow"></div>
+    <div id="player"><canvas id="sprite"></canvas><canvas id="frog"></canvas><div id="crown"></div></div>
+    <div id="spots"></div>
+  </div>
+  <div id="shade"></div>
+  <div id="effects"></div>
+  <header class="hud">
+    <button id="location" class="enamel" aria-label="打开小屋地图" title="小屋地图 (M)">
+      <span class="avatar"><img src="./assets/bust.webp" alt=""></span>
+      <span class="brand"><b>奶蛙的家</b><small><span data-art="pin"></span><span id="roomName">阳光客厅</span></small></span>
+    </button>
+    <div class="tools">
+      <button id="counter" class="enamel" aria-label="收集进度，打开星星手册"><span data-art="star"></span><span id="count">0</span><span class="total">/ 12</span></button>
+      <button id="map" class="enamel round" data-art="map" aria-label="小屋地图" title="小屋地图 (M)"></button>
+      <button id="book" class="enamel round" data-art="book" aria-label="星星手册" title="星星手册 (B)"></button>
+      <button id="audio" class="enamel round" data-art="sound" title="关闭声音" aria-label="关闭声音"></button>
+    </div>
+  </header>
+  <aside id="speech" hidden aria-live="polite"></aside>
+  <div id="toast" class="snack" role="status" hidden></div>
+  <div id="controls" aria-label="操作提示">
+    <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>移动</span>
+    <i></i><span><kbd>E</kbd>互动</span><i></i><span><kbd class="long">空格</kbd>跳跃</span>
+    <i></i><span><span data-art="mouse"></span>点击前往</span>
+  </div>
+  <div id="touch">
+    <div id="stick" aria-label="拖动摇杆移动"><div id="knob"></div></div>
+    <button id="jump" class="touchbtn" aria-label="跳跃" data-art="jump"></button>
+    <button id="action" class="touchbtn">互动</button>
+  </div>
+  <div id="curtain"></div>
+  <div id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="panelHeading" id="panel"></section></div>
+</main>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
